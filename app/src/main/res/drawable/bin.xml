@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#FF4444"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Trash bin body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32,36h44v44c0,4.4 -3.6,8 -8,8h-28c-4.4,0 -8,-3.6 -8,-8v-44z" />
+
+    <!-- Lid -->
+    <path
+        android:fillColor="#FFBBBBBB"
+        android:pathData="M28,30h52v6h-52z" />
+
+    <!-- Handle on lid -->
+    <path
+        android:fillColor="#FF888888"
+        android:pathData="M44,24h20v6h-20z" />
+
+    <!-- Vertical lines (trash slats) -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#FFAAAAAA"
+        android:pathData="M44,40v32" />
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#FFAAAAAA"
+        android:pathData="M54,40v32" />
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#FFAAAAAA"
+        android:pathData="M64,40v32" />
+
+</vector>
